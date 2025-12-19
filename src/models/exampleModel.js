@@ -1,0 +1,8 @@
+// Modelo de ejemplo
+class ExampleModel {
+  constructor(data) {
+    this.data = data;
+  }
+}
+
+module.exports = ExampleModel;
